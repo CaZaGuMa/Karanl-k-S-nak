@@ -1,0 +1,6 @@
+{
+  "name": "Karanlık Sığınak",
+  "description": "Terk edilmiş yeraltı sığınağında fener, 6 mermili pompalı tüfek ve sağlık çantasıyla yaratıklardan kaçıp labirenti çözdüğünüz 3D birinci şahıs hayatta kalma oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
